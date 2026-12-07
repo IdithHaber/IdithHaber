@@ -4,7 +4,7 @@ I am a computer vision and applied machine learning scientist with a PhD in Bioe
 
 My background includes developing and deploying deep learning algorithms for 3D CT, quantitative cardiovascular MRI, physics-based modeling, numerical optimization, and experimental validation.
 
-I am excited about working combining modern deep learning and my scientific domain knowledge to solve challenging problems.
+I am excited about combining deep learning and my scientific domain knowledge to solve challenging problems.
 
 ### Technical Interests
 
